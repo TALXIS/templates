@@ -9,7 +9,7 @@
 		<Authors>NETWORG</Authors>
 		<Description>A collection of .NET templates for creating Power Platform components using a code-first approach. These templates will allow you to quickly scaffold projects with pre-configured settings and structure.</Description>
 		<PackageTags>powerplatform;dataverse;powerapps;talxis;networg</PackageTags>
-		<PackageProjectUrl>https://github.com/TALXIS/tools-devkit-templates</PackageProjectUrl>
+		<PackageProjectUrl>https://github.com/TALXIS/templates</PackageProjectUrl>
 		<PackageIcon>package-icon.png</PackageIcon>
 
 		<!-- Keep package type as 'Template' to show the package as a template package on nuget.org and make your template available in dotnet new search.-->
